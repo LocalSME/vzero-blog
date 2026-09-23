@@ -1,4 +1,4 @@
-# Served at https://creativedigitalgrowth.vercel.app/robots.txt
+# Served at https://localsme.vercel.app/robots.txt
 #
 # Deployed via v0.app -> Vercel, served from its own domain root.
 
@@ -6,4 +6,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://creativedigitalgrowth.vercel.app/sitemap-index.xml
+Sitemap: https://localsme.vercel.app/sitemap-index.xml

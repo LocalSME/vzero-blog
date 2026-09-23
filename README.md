@@ -4,16 +4,19 @@ A solo-author static blog built with Astro, Sveltia CMS, Pagefind search and Gis
 comments — the fourth in a set of independent sibling blogs, each with its own visual
 design and its own content:
 
-- GitHub Pages blog — warm serif, rounded cards
-- GitLab Pages blog — same family as above, independent content
-- Cloudflare Pages blog — cool, flat, technical, monospace labels
+- [LocalSME.github.io](https://github.com/LocalSME/LocalSME.github.io) (GitHub Pages) — warm serif, rounded cards
+- [localsme.gitlab.io](https://gitlab.com/LocalSME/localsme.gitlab.io) (GitLab Pages) — same family as above, independent content
+- [cloudflare-blog](https://github.com/LocalSME/cloudflare-blog) (Cloudflare Pages) — cool, flat, technical, monospace labels
 - **vzero-blog (this project)** — bold, high-contrast, thick borders and hard offset
   shadows; a print-zine/neo-brutalist register
 
-**Live at https://creativedigitalgrowth.vercel.app/** — deployed via v0.app -> Vercel,
-connected to [CreativeDigitalGrowth/vzero-blog](https://github.com/CreativeDigitalGrowth/vzero-blog)
-on GitHub (`main`, auto-deploys on push). See [CLAUDE.md](CLAUDE.md) for what's still
-left to configure (Giscus, socials, author details).
+Connected to [LocalSME/vzero-blog](https://github.com/LocalSME/vzero-blog) on GitHub
+(`main`, auto-deploys on push) for deployment via v0.app -> Vercel. **Not yet actually
+deployed** — `https://localsme.vercel.app/` is a placeholder domain following this
+project family's naming convention; correct it in `astro.config.mjs`,
+`public/admin/config.yml` and `public/robots.txt` once/if a real Vercel project exists.
+See [CLAUDE.md](CLAUDE.md) for what's still left to configure (Giscus, socials, author
+details).
 
 ## Quick start
 
